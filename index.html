@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101010">
+<meta name="description" content="Vinicius Lima — Design gráfico, identidade visual, direção de arte e conteúdo digital.">
+<title>Vinicius Lima — Design Portfolio</title>
+<style>
+:root{--bg:#101010;--panel:#171717;--ink:#f2f0eb;--muted:#99968f;--line:#343434;--acid:#d7ff55;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.brand span{color:var(--acid)}nav{display:flex;gap:30px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#c8c5be}nav a:hover,.text-link:hover{color:var(--acid)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
+.hero{padding:110px 0 90px;min-height:610px;display:flex;flex-direction:column;justify-content:space-between}.eyebrow{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--acid);display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--acid)}h1{font-size:clamp(64px,11.5vw,150px);line-height:.83;letter-spacing:-.085em;margin:36px 0 30px;font-weight:700}h1 em{font-family:var(--serif);font-weight:400;letter-spacing:-.09em}.hero-bottom{display:flex;justify-content:space-between;align-items:end;gap:30px}.intro{font-size:15px;line-height:1.65;color:#b7b4ad;max-width:410px}.hero-note{font-size:10px;line-height:1.7;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);text-align:right}.scroll{display:inline-flex;align-items:center;gap:12px;font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--acid);margin-top:26px}.scroll b{font-size:20px;font-weight:400}
+.section{padding:75px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:34px}.section-kicker{font-size:10px;letter-spacing:.18em;color:var(--acid);text-transform:uppercase}.section h2{font-size:clamp(34px,5vw,62px);letter-spacing:-.06em;margin:12px 0 0}.section-desc{color:var(--muted);font-size:12px;line-height:1.6;max-width:260px;text-align:right}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 24px}.filter{border:1px solid var(--line);background:transparent;color:#aaa;padding:10px 14px;border-radius:99px;font-size:10px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}.filter.active,.filter:hover{background:var(--acid);color:#101010;border-color:var(--acid)}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:34px 22px}.project{min-width:0;cursor:pointer}.visual{height:clamp(240px,37vw,440px);overflow:hidden;position:relative;background:#202020;display:flex;align-items:center;justify-content:center;transition:transform .35s}.project:hover .visual{transform:translateY(-4px)}.project-meta{display:flex;justify-content:space-between;gap:15px;padding-top:15px}.project-title{font-size:17px;letter-spacing:-.03em}.project-type{font-size:10px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;margin-top:5px}.project-no{font-size:11px;color:var(--acid)}
+/* Conceitos visuais feitos em CSS para manter o site independente de imagens externas */
+.aura{background:#d8d2c7;color:#24221f}.aura .bottle{width:112px;height:230px;background:linear-gradient(90deg,#c6b9a7,#eee7dc 48%,#b6a894);border-radius:12px 12px 22px 22px;box-shadow:22px 28px 40px #51483b55;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column}.aura .bottle:before{content:"";position:absolute;top:-28px;width:34px;height:30px;background:#252522;border-radius:4px 4px 0 0}.aura .bottle strong{font:italic 29px var(--serif);letter-spacing:-.08em}.aura .bottle small{font-size:6px;letter-spacing:.2em;margin-top:8px}.aura .orb{position:absolute;width:280px;height:280px;border-radius:50%;background:#b7a995;filter:blur(1px);right:12%;top:20%;opacity:.55}.aura .caption{position:absolute;left:7%;top:10%;font:italic 35px var(--serif);line-height:.95}.aura .sub{position:absolute;bottom:8%;left:7%;font-size:8px;letter-spacing:.2em}
+.nord{background:#c8d1c4;color:#20251f}.nord .cup{width:170px;height:190px;background:linear-gradient(90deg,#eee9db,#fffdf1 50%,#d6d0c0);border-radius:12px 12px 40px 40px;box-shadow:18px 25px 30px #30392b44;position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;transform:rotate(-5deg)}.nord .cup:before{content:"";position:absolute;width:55px;height:55px;border:13px solid #e8e2d3;border-left:0;border-radius:0 50% 50% 0;right:-57px;top:48px}.nord .cup strong{font-size:34px;letter-spacing:-.12em}.nord .cup small{font-size:7px;letter-spacing:.22em;margin-top:8px}.nord .stamp{position:absolute;top:10%;left:8%;font:italic 30px var(--serif)}.nord .bottom{position:absolute;bottom:9%;right:8%;font-size:8px;letter-spacing:.2em}
+.club{background:#e5a3ad;color:#251b20}.club .poster{width:62%;height:80%;background:#171717;color:#f5eee5;display:flex;flex-direction:column;justify-content:space-between;padding:22px;transform:rotate(4deg);box-shadow:22px 24px 0 #a75f70}.club .poster small{font-size:8px;letter-spacing:.2em}.club .poster strong{font-size:clamp(48px,8vw,105px);line-height:.75;letter-spacing:-.09em}.club .poster em{font:italic 24px var(--serif);color:var(--acid)}.club .poster span{font-size:8px;letter-spacing:.15em}
+.form{background:#b6b3a8;color:#1b1b19}.form .sheet{width:72%;height:82%;background:#ece9df;padding:7%;display:flex;flex-direction:column;justify-content:space-between;box-shadow:20px 20px 0 #89877e;transform:rotate(-3deg)}.form .sheet .big{font-size:clamp(40px,7vw,90px);line-height:.78;letter-spacing:-.1em;font-weight:700}.form .sheet em{font:italic 25px var(--serif)}.form .sheet small{font-size:8px;letter-spacing:.16em}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:start}.about-copy{font-size:clamp(21px,2.7vw,32px);line-height:1.3;letter-spacing:-.04em;max-width:590px}.about-copy em{font-family:var(--serif);color:var(--acid)}.about-side{color:var(--muted);font-size:13px;line-height:1.8}.skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.skills span{border:1px solid var(--line);padding:10px 13px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#d0cdc5}
+.services{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}.service{padding:25px 22px 25px 0;border-bottom:1px solid var(--line)}.service+.service{padding-left:22px;border-left:1px solid var(--line)}.service small{color:var(--acid);font-size:10px}.service h3{font-size:20px;letter-spacing:-.04em;margin:22px 0 10px}.service p{font-size:12px;line-height:1.7;color:var(--muted);max-width:260px}
+.contact{padding:100px 0 90px;background:var(--acid);color:#111}.contact .section-kicker{color:#333}.contact h2{font-size:clamp(52px,10vw,120px);line-height:.85;letter-spacing:-.09em;margin:30px 0 36px}.contact-row{display:flex;justify-content:space-between;align-items:end;gap:20px}.contact p{font-size:13px;line-height:1.7;max-width:340px}.contact a{border-bottom:1px solid #111;padding-bottom:7px;font-size:12px;text-transform:uppercase;letter-spacing:.1em}.footer{padding:24px 0;display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.12em;text-transform:uppercase}
+.modal{position:fixed;inset:0;background:#000d;display:none;align-items:center;justify-content:center;padding:20px;z-index:10}.modal.open{display:flex}.modal-card{background:#171717;border:1px solid #444;max-width:520px;width:100%;padding:30px;position:relative}.modal-card h3{font-size:32px;letter-spacing:-.06em;margin:10px 0}.modal-card p{color:#aaa;font-size:13px;line-height:1.7}.close{position:absolute;right:18px;top:14px;background:none;color:white;border:0;font-size:25px;cursor:pointer}
+@media(max-width:700px){.wrap{width:min(100% - 34px,1200px)}.topbar{height:66px}nav{display:none;position:absolute;top:66px;left:0;right:0;background:#151515;padding:22px;flex-direction:column;z-index:5;border-bottom:1px solid var(--line)}nav.open{display:flex}.menu{display:block}.hero{padding:85px 0 65px;min-height:570px}h1{font-size:clamp(62px,17vw,110px)}.hero-bottom{align-items:start;flex-direction:column}.hero-note{text-align:left}.section{padding:58px 0}.section-head{align-items:start;flex-direction:column;gap:14px}.section-desc{text-align:left}.grid{grid-template-columns:1fr;gap:27px}.visual{height:330px}.about{grid-template-columns:1fr;gap:25px}.services{grid-template-columns:1fr}.service+.service{padding-left:0;border-left:0}.contact{padding:75px 0}.contact-row{align-items:start;flex-direction:column}.footer{gap:12px;flex-direction:column}}
+
+.case-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.case-card{border:1px solid var(--line);background:#151515;overflow:hidden}
+.case-card .case-copy{padding:22px}
+.case-card h3{font-size:25px;letter-spacing:-.05em;margin:7px 0 10px}
+.case-card h3 a{color:inherit}
+.case-card h3 a:hover{color:var(--acid)}
+.case-card p{font-size:12px;color:var(--muted);line-height:1.7;max-width:620px}
+.case-label{font-size:10px;color:var(--acid);letter-spacing:.15em;text-transform:uppercase}
+.case-label a{color:inherit}
+.case-label a:hover{text-decoration:underline}
+.case-photo{display:grid;grid-template-columns:1.2fr .8fr;gap:8px;padding:8px;background:#090909}
+.case-photo>a{display:block;min-width:0;overflow:hidden}
+.case-photo img{width:100%;height:100%;min-height:260px;object-fit:cover;display:block;transition:transform .35s}
+.case-photo>a:hover img{transform:scale(1.025)}
+.case-photo .poster{object-fit:contain;background:#0b0b0b;max-height:520px}
+.case-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:8px;background:#090909}
+.case-strip img{width:100%;height:140px;object-fit:cover}
+.case-strip>a{display:block;min-width:0;color:inherit}
+.case-strip .mockup-preview{margin:0;padding:14px;align-items:flex-end;justify-content:flex-start;text-align:left}
+.case-strip .mockup-preview img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
+.case-strip .mockup-preview:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
+.case-strip .mockup-preview figcaption{position:relative;z-index:1;color:#fff}
+.case-strip .mockup-preview strong{display:block;font-size:16px;letter-spacing:.02em}
+.case-strip .mockup-preview small{display:block;margin-top:4px;font-size:8px;letter-spacing:.16em}
+.brand-board{padding:24px;background:#d8d5ce;color:#181818}
+.brand-main{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:190px}
+.koro-logo{font-size:clamp(42px,7vw,86px);font-weight:700;letter-spacing:-.1em;display:flex;align-items:center;gap:15px}
+.koro-symbol{font-size:.85em;line-height:1;transform:rotate(45deg)}
+.brand-tag{font:italic 18px var(--serif);max-width:160px}
+.logo-explain{border-top:1px solid #999;padding-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:10px;line-height:1.5}
+.logo-explain a{color:inherit;text-decoration:none}
+.logo-explain a:hover{text-decoration:underline}
+.logo-explain a:focus-visible,.spec-list a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.logo-explain strong{display:block;font-size:12px;margin-bottom:5px}
+.mockup-row{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:16px}
+.mock{min-height:145px;background:#222;display:flex;align-items:center;justify-content:center;padding:15px;position:relative;overflow:hidden}
+.mock-link{color:inherit;text-decoration:none;transition:filter .2s,transform .2s}
+.mock-link:hover{color:inherit;filter:brightness(1.12);transform:translateY(-3px)}
+.mock-link:focus-visible,.campaign-board-link:focus-visible,.case-strip>a:focus-visible,.case-photo>a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.mock.card{background:#eee9df;color:#161616;transform:none}
+.mock.card strong{font-size:22px;letter-spacing:-.08em}
+.mock.bag:before{content:"";width:90px;height:95px;background:#202020;border-radius:3px 3px 10px 10px;box-shadow:0 -12px 0 -7px #202020}
+.mock.bag:after{content:"";position:absolute;width:38px;height:26px;border:5px solid #202020;border-bottom:0;border-radius:30px 30px 0 0;top:27px}
+.mock.bottle:before{content:"";width:48px;height:110px;border-radius:12px 12px 8px 8px;background:linear-gradient(90deg,#111,#444,#111);box-shadow:0 -12px 0 -3px #111}
+.mock.bottle:after{content:"K";position:absolute;color:#eee;font-size:20px;font-weight:bold}
+.campaign-board{padding:18px;background:#c8c5bc;color:#171717}
+.campaign-board-link{display:block;color:inherit;text-decoration:none;transition:filter .2s}
+.campaign-board-link:hover{color:inherit;filter:brightness(1.08)}
+.campaign-head{display:flex;justify-content:space-between;align-items:start;gap:12px}
+.campaign-head strong{font-size:clamp(25px,4vw,46px);line-height:.9;letter-spacing:-.07em}
+.campaign-head small{font-size:9px;letter-spacing:.15em}
+.ad-grid{display:grid;grid-template-columns:1.1fr .8fr .8fr;gap:9px;margin-top:18px;align-items:stretch}
+.ad{background:#181818;color:#eee;padding:15px;min-height:140px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden}
+.ad strong{font-size:clamp(20px,3vw,34px);line-height:.88;letter-spacing:-.07em}
+.ad span{font-size:8px;letter-spacing:.13em}
+.ad.phone{border:5px solid #111;border-radius:22px;min-height:225px;background:linear-gradient(145deg,#242424,#080808)}
+.ad.phone strong{color:var(--acid)}
+.ad.banner{background:#e9e6df;color:#111;min-height:100px;grid-column:span 2}
+.spec-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:13px}
+.spec-list a{border:1px solid #555;padding:7px 9px;font-size:9px;letter-spacing:.06em;color:inherit}
+.spec-list a:hover{border-color:var(--acid);color:var(--acid)}
+@media(max-width:700px){.case-grid{grid-template-columns:1fr}.case-photo{grid-template-columns:1fr}.case-photo img{max-height:340px}.case-strip{grid-template-columns:1fr 1fr}.brand-main{flex-direction:column;align-items:flex-start;padding:20px 0}.logo-explain{grid-template-columns:1fr}.mockup-row{grid-template-columns:1fr 1fr}.ad-grid{grid-template-columns:1fr 1fr}.ad.banner{grid-column:span 2}}
+
+</style>
+</head>
+<body>
+<header class="wrap topbar">
+  <a class="brand" href="#top">VL<span>—</span> DESIGN</a>
+  <nav id="nav"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
+  <button class="menu" id="menu" aria-label="Abrir menu">MENU</button>
+</header>
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <div class="eyebrow">Design gráfico · Identidade visual · São Paulo, BR</div>
+    <h1>VINICIUS<br><em>LIMA</em><br>DESIGN<span style="color:var(--acid)">.</span></h1>
+  </div></a>
+  <div class="hero-bottom">
+    <div><p class="intro">Transformo ideias em identidades visuais e peças gráficas para o dia a dia das marcas. Do conceito às adaptações digitais, penso cada formato para funcionar com clareza no contexto em que será usado.</p><a class="scroll" href="#projetos"><b>↓</b> Explore os projetos</a></div>
+    <div class="hero-note">DESIGN INDEPENDENTE<br>BRANDING & CAMPANHAS<br>SÃO PAULO, BR</div>
+  </div>
+</section>
+
+<section class="section" id="projetos">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">01 / Portfólio</div><h2>Projetos em destaque<span style="color:var(--acid)">.</span></h2></div><p class="section-desc">Identidades, campanhas e estudos visuais apresentados em diferentes formatos.</p></div>
+  <div class="case-grid">
+   <article class="case-card" style="grid-column:1/-1">
+    <div class="case-photo">
+      <a href="cultura-de-pista.html" aria-label="Abrir projeto Cultura de Pista"><img src="assets/dj-event-photo.jpg" alt="Fotografia de DJ em evento, com luz ambiente quente"></a>
+      <a href="cultura-de-pista.html" aria-label="Abrir cartaz do projeto Cultura de Pista"><img class="poster" src="assets/cultura-de-pista-poster-dj-paypal.png" alt="Cartaz conceitual Cultura de Pista com DJ PAYPAL e convidados"></a>
+    </div>
+    <div class="case-copy">
+      <div class="case-label"><a href="cultura-de-pista.html">01 / Cultura de pista — campanha de evento</a></div>
+      <h3><a href="cultura-de-pista.html">Da fotografia à campanha.</a></h3>
+      <p>Estudo de campanha para uma festa independente. A fotografia de pista conduz a direção de arte, enquanto a tipografia condensada e o contraste entre rosa, preto e off-white organizam as informações do cartaz. A mesma linguagem pode orientar as peças digitais da divulgação.</p>
+      <div class="spec-list"><a href="cultura-de-pista.html">Cartaz principal</a><a href="cultura-de-pista.html">Feed 4:5</a><a href="cultura-de-pista.html">Story 9:16</a><a href="cultura-de-pista.html">Reels cover</a><a href="cultura-de-pista.html">Variações de texto</a></div>
+    </div>
+   </article>
+
+   <article class="case-card">
+    <div class="brand-board">
+      <div class="brand-main">
+        <div class="koro-logo"><span class="koro-symbol">✳</span>KORO</div>
+        <div class="brand-tag">creative studio<br>ideas in motion.</div>
+      </div>
+      <div class="logo-explain">
+        <a href="koro.html"><strong>01 / Símbolo</strong>Forma estelar modular: encontro entre movimento, conexão e criação.</a>
+        <a href="koro.html"><strong>02 / Tipografia</strong>Wordmark geométrico, compacto e legível em tamanhos reduzidos.</a>
+        <a href="koro.html"><strong>03 / Sistema</strong>Preto, off-white e verde ácido para contraste e reconhecimento.</a>
+      </div>
+      <div class="mockup-row">
+        <a class="mock mock-link bag" href="koro.html" aria-label="Abrir mockup da tote bag KORO"><span style="position:absolute;color:#d8d5ce;font-size:20px;z-index:1">✳</span></a>
+        <a class="mock mock-link card" href="koro.html" aria-label="Abrir mockup do cartão KORO"><strong>KORO<br><small style="font-size:7px;letter-spacing:.2em">CREATIVE STUDIO</small></strong></a>
+        <a class="mock mock-link bottle" href="koro.html" aria-label="Abrir mockup de embalagem KORO"></a>
+      </div>
+    </div>
+    <div class="case-copy">
+      <div class="case-label"><a href="koro.html">02 / KORO — identidade visual conceitual</a></div>
+      <h3><a href="koro.html">Um sistema, várias aplicações.</a></h3>
+      <p>Identidade visual para um estúdio criativo fictício. O sistema combina símbolo, logotipo e uma paleta de alto contraste, com aplicações conceituais em cartão, tote bag e embalagem. O foco do estudo é manter reconhecimento mesmo quando a marca aparece em tamanhos e suportes diferentes.</p>
+      <div class="spec-list"><a href="koro.html">Logo principal</a><a href="koro.html">Logo reduzido</a><a href="koro.html">Paleta & tipografia</a><a href="koro.html">Brand guidelines</a><a href="koro.html">Mockups</a></div>
+    </div>
+   </article>
+
+   <article class="case-card">
+    <a class="campaign-board-link" href="drop-001.html" aria-label="Abrir projeto da campanha DROP 001"><div class="campaign-board">
+      <div class="campaign-head"><strong>NEW<br>VISIONS<br>IN DESIGN.</strong><small>DROP 001<br>CAMPAIGN SYSTEM<br>2026</small></div>
+      <div class="ad-grid">
+        <div class="ad"><span>KORO / META FEED</span><strong>MAKE<br>IT<br>MOVE.</strong><span>DISCOVER THE NEW COLLECTION ↗</span></div>
+        <div class="ad phone"><span>STORY / 9:16</span><strong>NEW<br>DROP<br><span style="color:#eee">001</span></strong><span>SHOP NOW ↗</span></div>
+        <div class="ad"><span>DISPLAY / SQUARE</span><strong>NEW<br>IDEAS.</strong><span>EXPLORE ↗</span></div>
+        <div class="ad banner"><strong>BUILT FOR WHAT'S NEXT.</strong><span>EMAIL HERO / 600 × 240</span></div>
+      </div>
+    </div></a>
+    <div class="case-copy">
+      <div class="case-label"><a href="drop-001.html">03 / DROP 001 — campanha multiplataforma</a></div>
+      <h3><a href="drop-001.html">Uma ideia. Todos os formatos.</a></h3>
+      <p>Exercício de campanha para um lançamento fictício da KORO. A ideia “New visions in design” serve como eixo para anúncios sociais, formatos verticais, display e e-mail. Cada peça prioriza uma mensagem curta, mantendo cores e hierarquia consistentes entre canais.</p>
+      <div class="spec-list"><a href="drop-001.html">Meta Feed / Story / Reels</a><a href="drop-001.html">PMax: 1:1 / 4:5 / 1.91:1</a><a href="drop-001.html">Email header & hero</a><a href="drop-001.html">IAB banners</a><a href="drop-001.html">GIF / vídeo curto</a><a href="drop-001.html">QA & exports</a></div>
+    </div>
+   </article>
+
+   <article class="case-card" style="grid-column:1/-1">
+    <div class="case-copy">
+      <div class="case-label"><a href="estudos-visuais.html">04 / Estudos visuais — coleção</a></div>
+      <h3><a href="estudos-visuais.html">Branding, produto e linguagem editorial.</a></h3>
+      <p>Quatro exercícios de direção visual com propostas distintas: embalagem para AURA, identidade de cafeteria para NØRD, campanha de evento para AFTER HOURS e experimentos gráficos em FORM. São estudos conceituais, não trabalhos encomendados por essas marcas.</p>
+    </div>
+    <div class="case-strip">
+      <a href="aura.html" aria-label="Abrir identidade visual AURA"><figure class="visual mockup-preview" style="height:190px"><img src="assets/mockup-skincare.jpg" alt="Frasco de skincare em cenário minimalista"><figcaption><strong>AURA</strong><small>SKIN ESSENTIALS</small></figcaption></figure></a>
+      <a href="nord-coffee.html" aria-label="Abrir identidade visual NØRD Coffee & Bakery"><figure class="visual mockup-preview" style="height:190px"><img src="assets/mockup-coffee.jpg" alt="Xícaras de café vistas de cima"><figcaption><strong>NØRD</strong><small>COFFEE & BAKERY</small></figcaption></figure></a>
+      <a href="after-hours.html" aria-label="Abrir projeto AFTER HOURS"><div class="visual club" style="height:190px"><div class="poster"><small>INDEPENDENT MUSIC</small><strong>AFTER<br><em>HOURS</em></strong><span>CLUB SERIES</span></div></div></a>
+    </div>
+   </article>
+  </div>
+  <p style="font-size:10px;color:var(--muted);margin-top:28px;letter-spacing:.06em">* Projetos conceituais desenvolvidos para demonstração de linguagem visual.</p>
+ </div>
+</section>
+
+<section class="section" id="sobre">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">02 / Perfil</div><h2>Sobre mim<span style="color:var(--acid)">.</span></h2></div></div>
+  <div class="about">
+   <div class="about-copy">Sou Vinicius Lima, designer visual interessado em como <em>imagem, cultura e comunicação</em> podem dar forma a ideias claras e memoráveis.</div>
+   <div class="about-side">Desenvolvo conceitos visuais e peças gráficas para marcas, projetos culturais e comunicação digital. Meu processo passa por entender o objetivo, definir uma direção visual e adaptar a solução aos formatos necessários, cuidando também da organização dos arquivos para entrega. Minha formação inclui Audiovisual e curso técnico em Informática, combinação que amplia meu repertório em imagem e minha familiaridade com ferramentas e processos digitais.
+    <div class="skills"><span>Photoshop</span><span>Illustrator</span><span>Premiere Pro</span><span>After Effects</span><span>Figma</span><span>Canva</span><span>Adaptação de formatos</span><span>QA visual</span></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="section" id="servicos">
+ <div class="wrap">
+  <div class="section-head"><div><div class="section-kicker">03 / O que eu faço</div><h2>Serviços<span style="color:var(--acid)">.</span></h2></div></div>
+  <div class="services">
+   <div class="service"><small>01 — IDENTIDADE</small><h3>Branding & identidade</h3><p>Criação e organização de sistemas visuais: logotipo, cores, tipografia e aplicações para diferentes pontos de contato.</p></div>
+   <div class="service"><small>02 — DIGITAL</small><h3>Conteúdo & campanhas</h3><p>Peças para redes sociais, anúncios, stories, banners e e-mail, com adaptações adequadas a cada canal.</p></div>
+   <div class="service"><small>03 — EDITORIAL</small><h3>Peças gráficas</h3><p>Cartazes, flyers e materiais de comunicação com atenção à hierarquia, leitura e preparação dos arquivos.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="contact" id="contato">
+ <div class="wrap">
+  <div class="section-kicker">04 / Vamos conversar?</div>
+  <h2>Tem um projeto<br>em mente<span style="font-family:var(--serif);font-style:italic">?</span></h2>
+  <div class="contact-row"><p>Tem uma identidade, campanha ou peça gráfica para tirar do papel? Conte um pouco sobre o contexto e o que você precisa.</p><a href="contato.html">Fale comigo ↗</a></div>
+ </div>
+</section>
+</main>
+<footer class="wrap footer"><span>© 2026 Vinicius Lima</span><span>Design portfolio / São Paulo, Brasil</span><a href="#top">Voltar ao topo ↑</a></footer>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="close" id="close" aria-label="Fechar">×</button><div class="section-kicker">Estudo visual / Projeto conceitual</div><h3 id="modal-title"></h3><p id="modal-info"></p></div></div>
+<script>
+const modal=document.getElementById('modal');
+function closeModal(){modal.classList.remove('open')}
+document.getElementById('close').addEventListener('click',closeModal);
+modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+document.getElementById('menu').addEventListener('click',()=>document.getElementById('nav').classList.toggle('open'));document.querySelectorAll('nav a').forEach(a=>a.addEventListener('click',()=>document.getElementById('nav').classList.remove('open')));
+</script>
+</body>
+</html>

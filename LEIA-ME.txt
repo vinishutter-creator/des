@@ -1,0 +1,27 @@
+VINICIUS LIMA — DESIGN PORTFOLIO
+Versão atualizada com campanhas e estudos conceituais.
+
+Como visualizar:
+1. Extraia o ZIP mantendo a pasta assets junto do index.html.
+2. Abra index.html em um navegador moderno.
+
+Antes de publicar:
+- Substitua SEU-EMAIL-AQUI pelo seu e-mail real.
+- Revise data, local, nome da festa e demais informações do cartaz; são dados demonstrativos.
+- Os projetos KORO e DROP 001 são estudos fictícios/conceituais, não trabalhos de clientes reais.
+- A fotografia de evento foi fornecida pelo usuário. Confirme que possui autorização para publicá-la e que as pessoas retratadas podem aparecer no portfólio.
+
+Conteúdo:
+- Cultura de Pista: foto original + cartaz conceitual com DJ PAYPAL e convidados.
+- KORO: conceito de identidade, explicação do símbolo e mockups.
+- DROP 001: conceito de campanha multiformato com Meta, PMax, email e display.
+- Coleção de estudos visuais: AURA, NØRD, AFTER HOURS e FORM, cada um com sua própria página.
+- NØRD Coffee & Bakery: identidade conceitual com estudos de copo, embalagem de pão e sacola.
+
+As imagens de capa e os mockups dos projetos na página inicial e na coleção são clicáveis e abrem suas páginas de apresentação.
+
+Fotografias de apoio:
+- Café: https://images.unsplash.com/photo-1495474472287-4d71bcdd2085
+- Skincare: https://images.unsplash.com/photo-1608571423902-eed4a5ad8108
+- Pães: https://images.unsplash.com/photo-1509440159596-0249088772ff
+- Uso conforme a licença Unsplash: https://unsplash.com/license
