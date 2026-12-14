@@ -134,4 +134,33 @@ h1{font-size:clamp(48px,9vw,100px);line-height:.9;letter-spacing:-.085em;margin:
 .contact-form button{justify-self:start;border:0;background:var(--acid);color:#111;padding:13px 18px;font:inherit;font-size:11px;font-weight:bold;letter-spacing:.1em;text-transform:uppercase;cursor:pointer}
 .contact-form button:hover{background:#c8ef43}
 .form-note{font-size:11px!important;color:var(--muted)}
+@keyframes brand-spin{to{transform:rotate(360deg)}}
+@keyframes page-enter{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.topbar{animation:page-enter .55s ease both}
+.brand-star{display:inline-block;margin:0 5px 0 2px;font-size:15px;line-height:1;transform-origin:center;animation:brand-spin 12s linear infinite}
+.page>.back{animation:page-enter .5s .04s ease both}
+.page>.kicker{animation:page-enter .55s .1s ease both}
+.page>h1{animation:page-enter .65s .16s ease both}
+.page>.lead{animation:page-enter .65s .22s ease both}
+.page>.project-content,.page>.artwork,.page>.contact-card{animation:page-enter .7s .3s ease both}
+.project-content>h2{animation:page-enter .55s .12s ease both}
+.project-content>p,.project-content>.detail-list{animation:page-enter .6s .2s ease both}
+.artwork{transition:filter .35s ease}
+.artwork img,.nord-photo img,.aura-photo img,.after-photo img{transition:transform .65s ease}
+.artwork:hover img,.nord-photo:hover img,.aura-photo:hover img,.after-photo:hover img{transform:scale(1.025)}
+.brand-app,.ad,.nord-application,.aura-app,.after-asset,.form-studies div,.mockup-gallery figure{transition:transform .3s ease,filter .3s ease}
+.brand-app:hover,.ad:hover,.nord-application:hover,.aura-app:hover,.after-asset:hover,.form-studies div:hover,.mockup-gallery figure:hover{transform:translateY(-4px);filter:brightness(1.04)}
+.nord-cup,.nord-wrap,.nord-bag,.aura-bottle{transition:transform .35s ease}
+.nord-application:hover .nord-cup,.nord-application:hover .nord-bag,.aura-app:hover .aura-bottle{transform:translateY(-7px) scale(1.04)}
+.nord-application:hover .nord-wrap{transform:rotate(-5deg) translateY(-7px) scale(1.04)}
+.form-art:before,.form-art:after{transition:transform .45s ease}
+.form-art:hover:before{transform:translate(8px,-5px)}
+.form-art:hover:after{transform:rotate(-9deg) translate(-7px,5px)}
+.after-poster strong{transition:transform .35s ease}
+.after-poster:hover strong{transform:translateX(6px)}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+ .study:hover,.brand-app:hover,.ad:hover,.nord-application:hover,.aura-app:hover,.after-asset:hover,.form-studies div:hover,.mockup-gallery figure:hover,.artwork:hover img,.nord-photo:hover img,.aura-photo:hover img,.after-photo:hover img,.nord-application:hover .nord-cup,.nord-application:hover .nord-bag,.nord-application:hover .nord-wrap,.aura-app:hover .aura-bottle,.form-art:hover:before,.form-art:hover:after,.after-poster:hover strong{transform:none!important;filter:none!important}
+}
 @media(max-width:650px){.wrap{width:calc(100% - 34px)}.topbar{height:66px}.topbar nav{gap:12px;font-size:9px}.page{padding-top:45px}.artwork-pair,.detail-list,.brand-apps,.campaign-grid,.study-grid,.mockup-gallery{grid-template-columns:1fr}.artwork-pair img{min-height:220px}.brand-board{padding:24px}.brand-logo{align-items:flex-start;flex-direction:column;padding:15px 0}.campaign{padding:20px}.ad.banner{grid-column:auto}.footer{gap:12px;flex-direction:column}.nord-board,.aura-board,.after-board,.form-board{grid-template-columns:1fr;padding:7px}.nord-brand-panel,.nord-photo,.aura-brand-panel,.aura-photo,.after-poster,.after-photo,.form-sheet,.form-art{min-height:245px}.nord-applications,.aura-apps,.after-assets,.form-studies{grid-template-columns:1fr 1fr}.nord-guidelines{grid-template-columns:1fr}.nord-guidelines,.nord-applications,.aura-apps,.after-assets,.form-studies{grid-column:auto}}
