@@ -4,8 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#101010">
-<meta name="description" content="Vinicius Lima — Design gráfico, identidade visual, direção de arte e conteúdo digital.">
-<title>Vinicius Lima — Design Portfolio</title>
+<meta name="description" content="Vinicius Lima Creator — Design gráfico, fotografia, vídeo, identidade visual e direção de arte.">
+<title>Vinicius Lima Creator — Portfolio</title>
 <style>
 :root{--bg:#101010;--panel:#171717;--ink:#f2f0eb;--muted:#99968f;--line:#343434;--acid:#d7ff55;--serif:Georgia,"Times New Roman",serif;--sans:Arial,Helvetica,sans-serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1200px,calc(100% - 48px));margin:auto}.topbar{height:76px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.brand{font-size:13px;letter-spacing:.12em;text-transform:uppercase;font-weight:700}.brand span{color:var(--acid)}nav{display:flex;gap:30px;font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:#c8c5be}nav a:hover,.text-link:hover{color:var(--acid)}.menu{display:none;background:none;border:1px solid var(--line);color:var(--ink);padding:9px 12px}
@@ -31,6 +31,14 @@
 .case-card h3 a{color:inherit}
 .case-card h3 a:hover{color:var(--acid)}
 .case-card p{font-size:12px;color:var(--muted);line-height:1.7;max-width:620px}
+.aura-feature-link{display:block;color:inherit}
+.aura-feature{height:clamp(240px,37vw,440px);display:grid;grid-template-columns:.9fr 1.1fr;overflow:hidden;background:#d8d2c7;color:#24221f}
+.aura-feature-copy{padding:clamp(18px,3vw,32px);display:flex;flex-direction:column;justify-content:space-between;color:#24221f}
+.aura-feature-copy strong{font:italic clamp(44px,7vw,80px) var(--serif);letter-spacing:-.08em}
+.aura-feature-copy span{font-size:9px;letter-spacing:.16em;text-transform:uppercase;max-width:140px}
+.aura-feature-photo{position:relative;overflow:hidden}
+.aura-feature-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;background:#f0e9df;transition:transform .35s}
+.aura-feature-link:hover .aura-feature-photo img{transform:scale(1.025)}
 .case-label{font-size:10px;color:var(--acid);letter-spacing:.15em;text-transform:uppercase}
 .case-label a{color:inherit}
 .case-label a:hover{text-decoration:underline}
@@ -46,12 +54,20 @@
 .case-strip .mockup-preview img{position:absolute;inset:0;width:100%;height:100%;min-height:0;object-fit:cover}
 .case-strip .mockup-preview:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,#000b)}
 .case-strip .mockup-preview figcaption{position:relative;z-index:1;color:#fff}
+.case-strip .aura-preview img{object-fit:contain;background:#e8e1d8}
+.case-strip .aura-preview:after{display:none}
+.case-strip .aura-preview figcaption{padding:9px 10px;background:#f0e9dfed;color:#24221f}
+.case-strip .aura-preview figcaption strong,.case-strip .aura-preview figcaption small{color:#24221f}
 .case-strip .mockup-preview strong{display:block;font-size:16px;letter-spacing:.02em}
 .case-strip .mockup-preview small{display:block;margin-top:4px;font-size:8px;letter-spacing:.16em}
+.case-strip .nord-preview{align-items:center;justify-content:center;text-align:center;padding:0;background:#c8d1c4;color:#20251f}
+.case-strip .nord-preview img{inset:44px 0 0;height:calc(100% - 44px);object-fit:contain;background:#fff}
+.case-strip .aura-preview,.case-strip .nord-preview{align-items:flex-start;justify-content:flex-start;text-align:left}
+.case-strip .nord-preview figcaption{padding:6px 12px;background:#c8d1c4;color:#20251f}
+.case-strip .nord-preview figcaption strong,.case-strip .nord-preview figcaption small{color:#20251f}
 .brand-board{padding:24px;background:#d8d5ce;color:#181818}
 .brand-main{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:190px}
-.koro-logo{font-size:clamp(42px,7vw,86px);font-weight:700;letter-spacing:-.1em;display:flex;align-items:center;gap:15px}
-.koro-symbol{font-size:.85em;line-height:1;transform:rotate(45deg)}
+.koro-logo{display:block;width:clamp(210px,30vw,360px);height:auto}
 .brand-tag{font:italic 18px var(--serif);max-width:160px}
 .logo-explain{border-top:1px solid #999;padding-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;font-size:10px;line-height:1.5}
 .logo-explain a{color:inherit;text-decoration:none}
@@ -65,10 +81,14 @@
 .mock-link:focus-visible,.campaign-board-link:focus-visible,.case-strip>a:focus-visible,.case-photo>a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
 .mock.card{background:#eee9df;color:#161616;transform:none}
 .mock.card strong{font-size:22px;letter-spacing:-.08em}
-.mock.bag:before{content:"";width:90px;height:95px;background:#202020;border-radius:3px 3px 10px 10px;box-shadow:0 -12px 0 -7px #202020}
-.mock.bag:after{content:"";position:absolute;width:38px;height:26px;border:5px solid #202020;border-bottom:0;border-radius:30px 30px 0 0;top:27px}
+.mock.bag:before{content:"";width:90px;height:95px;background:#eee9df;border-radius:3px 3px 10px 10px;box-shadow:0 -12px 0 -7px #eee9df}
+.mock.bag:after{content:"";position:absolute;width:38px;height:26px;border:5px solid #eee9df;border-bottom:0;border-radius:30px 30px 0 0;top:27px}
+.mock.bag span{position:absolute;top:calc(50% - 13px);color:var(--acid);font-size:14px;line-height:1;z-index:1}
+.mock.bag strong{position:absolute;top:calc(50% + 7px);color:#171717;font-size:11px;letter-spacing:.04em;z-index:1}
 .mock.bottle:before{content:"";width:48px;height:110px;border-radius:12px 12px 8px 8px;background:linear-gradient(90deg,#111,#444,#111);box-shadow:0 -12px 0 -3px #111}
 .mock.bottle:after{content:"K";position:absolute;color:#eee;font-size:20px;font-weight:bold}
+.koro-apparel{display:block;padding:0;background:#e8e6e0;color:#171916}
+.koro-apparel img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .campaign-board{padding:18px;background:#c8c5bc;color:#171717}
 .campaign-board-link{display:block;color:inherit;text-decoration:none;transition:filter .2s}
 .campaign-board-link:hover{color:inherit;filter:brightness(1.08)}
@@ -106,34 +126,52 @@
 .club:hover .poster{transform:rotate(1deg) scale(1.025)}
 .form .sheet{transition:transform .35s ease}
 .form:hover .sheet{transform:rotate(0) translateY(-5px)}
-.koro-symbol{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
-.brand-board:hover .koro-symbol{transform:rotate(135deg)}
 body.motion-ready .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
  body.motion-ready .reveal{opacity:1;transform:none}
- .project:hover .visual,.club:hover .poster,.form:hover .sheet,.brand-board:hover .koro-symbol,.filter:hover,.mock-link:hover{transform:none!important;filter:none!important}
+ .project:hover .visual,.club:hover .poster,.form:hover .sheet,.filter:hover,.mock-link:hover,.photo-gallery figure:hover img{transform:none!important;filter:none!important}
 }
+.media-category{margin-top:42px}
+.media-category-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:16px}
+.media-category h3{margin:0;font-size:clamp(23px,3vw,34px);letter-spacing:-.06em}
+.media-category-head span{color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.video-gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:18px}
+.video-gallery figure{margin:0;overflow:hidden;border:1px solid var(--line);background:var(--panel)}
+.video-gallery video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#090909}
+.video-gallery figcaption{padding:10px 12px;color:var(--muted);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+.photo-gallery{columns:4;column-gap:12px}
+.photo-gallery figure{break-inside:avoid;position:relative;overflow:hidden;margin:0 0 12px;background:var(--panel)}
+.photo-gallery img{display:block;width:100%;height:auto;transition:transform .5s ease}
+.photo-gallery figure:hover img{transform:scale(1.035)}
+.photo-disclosure{margin-top:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.photo-disclosure summary{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0;color:var(--ink);font-size:11px;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;list-style:none}
+.photo-disclosure summary::-webkit-details-marker{display:none}
+.photo-disclosure summary:after{content:"+";color:var(--acid);font-size:18px}
+.photo-disclosure[open] summary:after{content:"−"}
+.photo-disclosure summary:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
+.photo-disclosure .photo-gallery{margin:0 0 16px}
+@media(max-width:700px){.video-gallery{grid-template-columns:1fr}.photo-gallery{columns:2;column-gap:8px}.photo-gallery figure{margin-bottom:8px}.media-category-head{align-items:flex-start;flex-direction:column;gap:8px}}
 
 </style>
 </head>
 <body>
 <header class="wrap topbar">
-  <a class="brand" href="#top">VL<span class="brand-star" aria-hidden="true">✳</span><span>—</span> DESIGN</a>
-  <nav id="nav"><a href="#projetos">Projetos</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
+  <a class="brand" href="#top">VL<span class="brand-star" aria-hidden="true">✳</span><span>—</span> CREATOR</a>
+  <nav id="nav"><a href="#projetos">Projetos</a><a href="simbolos.html">Símbolos</a><a href="#foto-video">Foto & vídeo</a><a href="#sobre">Sobre</a><a href="#servicos">Serviços</a><a href="#contato">Contato</a></nav>
   <button class="menu" id="menu" aria-label="Abrir menu">MENU</button>
 </header>
 <main id="top">
 <section class="wrap hero">
   <div>
-    <div class="eyebrow">Design gráfico · Identidade visual · São Paulo, BR</div>
-    <h1>VINICIUS<br><em>LIMA</em><br>DESIGN<span style="color:var(--acid)">.</span></h1>
-  </div></a>
+    <div class="eyebrow">Design · Foto · Vídeo · São Paulo, BR</div>
+    <h1>VINICIUS<br><em>LIMA</em><br>CREATOR<span style="color:var(--acid)">.</span></h1>
+  </div>
   <div class="hero-bottom">
-    <div><p class="intro">Transformo ideias em identidades visuais e peças gráficas para o dia a dia das marcas. Do conceito às adaptações digitais, penso cada formato para funcionar com clareza no contexto em que será usado.</p><a class="scroll" href="#projetos"><b>↓</b> Explore os projetos</a></div>
-    <div class="hero-note">DESIGN INDEPENDENTE<br>BRANDING & CAMPANHAS<br>SÃO PAULO, BR</div>
+    <div><p class="intro">Crio identidades visuais e conteúdo em foto e vídeo para marcas e projetos culturais. Do conceito às adaptações digitais, penso cada formato para funcionar com clareza no contexto em que será usado.</p><a class="scroll" href="#projetos"><b>↓</b> Explore os projetos</a></div>
+    <div class="hero-note">CRIAÇÃO INDEPENDENTE<br>IDENTIDADE & CONTEÚDO<br>SÃO PAULO, BR</div>
   </div>
 </section>
 
@@ -157,8 +195,8 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
    <article class="case-card">
     <div class="brand-board">
       <div class="brand-main">
-        <div class="koro-logo"><span class="koro-symbol">✳</span>KORO</div>
-        <div class="brand-tag">creative studio<br>ideas in motion.</div>
+        <img class="koro-logo" src="assets/koro-logo.svg" alt="KORO">
+        <div class="brand-tag">streetwear<br>feito pra rua.</div>
       </div>
       <div class="logo-explain">
         <a href="koro.html"><strong>01 / Símbolo</strong>Forma estelar modular: encontro entre movimento, conexão e criação.</a>
@@ -166,34 +204,31 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
         <a href="koro.html"><strong>03 / Sistema</strong>Preto, off-white e verde ácido para contraste e reconhecimento.</a>
       </div>
       <div class="mockup-row">
-        <a class="mock mock-link bag" href="koro.html" aria-label="Abrir mockup da tote bag KORO"><span style="position:absolute;color:#d8d5ce;font-size:20px;z-index:1">✳</span></a>
-        <a class="mock mock-link card" href="koro.html" aria-label="Abrir mockup do cartão KORO"><strong>KORO<br><small style="font-size:7px;letter-spacing:.2em">CREATIVE STUDIO</small></strong></a>
-        <a class="mock mock-link bottle" href="koro.html" aria-label="Abrir mockup de embalagem KORO"></a>
+        <a class="mock mock-link koro-apparel" href="koro.html" aria-label="Abrir mockup da camiseta KORO"><img src="assets/koro-camiseta-mockup.jpg" alt=""></a>
+        <a class="mock mock-link koro-apparel" href="koro.html" aria-label="Abrir mockup do moletom KORO"><img src="assets/koro-moletom-outdoor.png" alt=""></a>
+        <a class="mock mock-link koro-apparel" href="koro.html" aria-label="Abrir mockup do boné KORO"><img src="assets/koro-bone-mockup.jpg" alt=""></a>
       </div>
     </div>
     <div class="case-copy">
       <div class="case-label"><a href="koro.html">02 / KORO — identidade visual conceitual</a></div>
       <h3><a href="koro.html">Um sistema, várias aplicações.</a></h3>
-      <p>Identidade visual para um estúdio criativo fictício. O sistema combina símbolo, logotipo e uma paleta de alto contraste, com aplicações conceituais em cartão, tote bag e embalagem. O foco do estudo é manter reconhecimento mesmo quando a marca aparece em tamanhos e suportes diferentes.</p>
-      <div class="spec-list"><a href="koro.html">Logo principal</a><a href="koro.html">Logo reduzido</a><a href="koro.html">Paleta & tipografia</a><a href="koro.html">Brand guidelines</a><a href="koro.html">Mockups</a></div>
+      <p>Identidade visual para uma marca independente de streetwear. O sistema combina símbolo, logotipo e uma paleta de alto contraste, com aplicações em camiseta, moletom e boné.</p>
+      <div class="spec-list"><a href="koro.html">Logo principal</a><a href="simbolos.html#symbols-koro">Símbolos</a><a href="koro.html">Paleta & tipografia</a><a href="koro.html">Brand guidelines</a><a href="koro.html">Mockups</a></div>
     </div>
    </article>
 
    <article class="case-card">
-    <a class="campaign-board-link" href="drop-001.html" aria-label="Abrir projeto da campanha DROP 001"><div class="campaign-board">
-      <div class="campaign-head"><strong>NEW<br>VISIONS<br>IN DESIGN.</strong><small>DROP 001<br>CAMPAIGN SYSTEM<br>2026</small></div>
-      <div class="ad-grid">
-        <div class="ad"><span>KORO / META FEED</span><strong>MAKE<br>IT<br>MOVE.</strong><span>DISCOVER THE NEW COLLECTION ↗</span></div>
-        <div class="ad phone"><span>STORY / 9:16</span><strong>NEW<br>DROP<br><span style="color:#eee">001</span></strong><span>SHOP NOW ↗</span></div>
-        <div class="ad"><span>DISPLAY / SQUARE</span><strong>NEW<br>IDEAS.</strong><span>EXPLORE ↗</span></div>
-        <div class="ad banner"><strong>BUILT FOR WHAT'S NEXT.</strong><span>EMAIL HERO / 600 × 240</span></div>
+    <a class="aura-feature-link" href="aura.html" aria-label="Abrir identidade visual AURA Skin Essentials">
+      <div class="aura-feature">
+        <div class="aura-feature-copy"><strong>AURA</strong><span>Skin essentials<br>Ritual simples. Pele em equilíbrio.</span></div>
+        <div class="aura-feature-photo"><img src="assets/aura-bottle-perspective.png" alt="Frasco pump AURA Skin Essentials com rótulo em perspectiva"></div>
       </div>
-    </div></a>
+    </a>
     <div class="case-copy">
-      <div class="case-label"><a href="drop-001.html">03 / DROP 001 — campanha multiplataforma</a></div>
-      <h3><a href="drop-001.html">Uma ideia. Todos os formatos.</a></h3>
-      <p>Exercício de campanha para um lançamento fictício da KORO. A ideia “New visions in design” serve como eixo para anúncios sociais, formatos verticais, display e e-mail. Cada peça prioriza uma mensagem curta, mantendo cores e hierarquia consistentes entre canais.</p>
-      <div class="spec-list"><a href="drop-001.html">Meta Feed / Story / Reels</a><a href="drop-001.html">PMax: 1:1 / 4:5 / 1.91:1</a><a href="drop-001.html">Email header & hero</a><a href="drop-001.html">IAB banners</a><a href="drop-001.html">GIF / vídeo curto</a><a href="drop-001.html">QA & exports</a></div>
+      <div class="case-label"><a href="aura.html">03 / AURA — identidade visual & embalagem</a></div>
+      <h3><a href="aura.html">Menos ruído, mais cuidado.</a></h3>
+      <p>Identidade conceitual para uma linha essencial de skincare, com assinatura editorial, paleta mineral e estudos de embalagem para diferentes produtos.</p>
+      <div class="spec-list"><a href="aura.html">Identidade visual</a><a href="aura.html">Skincare</a><a href="aura.html">Embalagem</a><a href="aura.html">Mockups</a></div>
     </div>
    </article>
 
@@ -204,8 +239,8 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
       <p>Quatro exercícios de direção visual com propostas distintas: embalagem para AURA, identidade de cafeteria para NØRD, campanha de evento para AFTER HOURS e experimentos gráficos em FORM. São estudos conceituais, não trabalhos encomendados por essas marcas.</p>
     </div>
     <div class="case-strip">
-      <a href="aura.html" aria-label="Abrir identidade visual AURA"><figure class="visual mockup-preview" style="height:190px"><img src="assets/mockup-skincare.jpg" alt="Frasco de skincare em cenário minimalista"><figcaption><strong>AURA</strong><small>SKIN ESSENTIALS</small></figcaption></figure></a>
-      <a href="nord-coffee.html" aria-label="Abrir identidade visual NØRD Coffee & Bakery"><figure class="visual mockup-preview" style="height:190px"><img src="assets/mockup-coffee.jpg" alt="Xícaras de café vistas de cima"><figcaption><strong>NØRD</strong><small>COFFEE & BAKERY</small></figcaption></figure></a>
+      <a href="aura.html" aria-label="Abrir identidade visual AURA"><figure class="visual mockup-preview aura-preview" style="height:190px"><img src="assets/aura-bottle-perspective.png" alt="Frasco pump AURA Skin Essentials com rótulo em perspectiva"><figcaption><strong>AURA</strong><small>SKIN ESSENTIALS</small></figcaption></figure></a>
+      <a href="nord-coffee.html" aria-label="Abrir mockup de copo para viagem NØRD Coffee & Bakery"><figure class="visual mockup-preview nord-preview" style="height:190px"><img src="assets/nord-cup-mockup.png" alt=""><figcaption><strong>NØRD</strong><small>COFFEE & BAKERY</small></figcaption></figure></a>
       <a href="after-hours.html" aria-label="Abrir projeto AFTER HOURS"><div class="visual club" style="height:190px"><div class="poster"><small>INDEPENDENT MUSIC</small><strong>AFTER<br><em>HOURS</em></strong><span>CLUB SERIES</span></div></div></a>
     </div>
    </article>
@@ -214,9 +249,78 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
  </div>
 </section>
 
+<section class="section" id="foto-video">
+ <div class="wrap">
+  <div class="section-head">
+   <div><div class="section-kicker">02 / Fotografia & vídeo</div><h2>Foto & vídeo<span style="color:var(--acid)">.</span></h2></div>
+   <p class="section-desc">Registros de eventos, moda, retratos e bastidores de produção.</p>
+  </div>
+  <div class="media-category">
+   <div class="media-category-head"><h3>Eventos</h3><span>Fotografia & vídeo</span></div>
+   <div class="video-gallery">
+    <figure><video controls preload="none" playsinline poster="assets/foto-eventos-01.jpg"><source src="assets/video-eventos-01.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><figcaption>Registro de evento · vídeo 01</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="assets/foto-eventos-02.jpg"><source src="assets/video-eventos-02.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><figcaption>Registro de evento · vídeo 02</figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="assets/foto-eventos-03.jpg"><source src="assets/video-eventos-03.mp4" type="video/mp4">Seu navegador não suporta vídeo.</video><figcaption>Registro de evento · vídeo 03</figcaption></figure>
+   </div>
+   <details class="photo-disclosure">
+    <summary>Ver fotos de eventos (8)</summary>
+    <div class="photo-gallery">
+    <figure><img src="assets/foto-eventos-01.jpg" alt="Dançarino se apresentando em uma roda, observado pelo público" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-02.jpg" alt="DJ tocando em um palco com luz azul" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-03.jpg" alt="DJ sob iluminação vermelha em uma festa" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-04.jpg" alt="DJ se apresentando diante de uma cabine iluminada" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-05.jpg" alt="Duas pessoas em uma festa noturna" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-06.jpg" alt="Público em pista de dança sob iluminação colorida" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-07.jpg" alt="Dançarino em uma roda de pessoas" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-eventos-08.jpg" alt="Performance de dança em um evento noturno" loading="lazy" decoding="async"></figure>
+    </div>
+   </details>
+  </div>
+  <div class="media-category">
+   <div class="media-category-head"><h3>Moda & retratos</h3><span>Ensaios e editoriais</span></div>
+   <details class="photo-disclosure">
+    <summary>Ver mais (22 fotos)</summary>
+    <div class="photo-gallery">
+    <figure><img src="assets/foto-moda-01.jpg" alt="Retrato editorial de modelo em fundo claro" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-02.jpg" alt="Modelo em vestido escuro em um estúdio" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-03.jpg" alt="Retrato de modelo com cabelo ruivo" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-04.jpg" alt="Retrato de beleza em preto e branco" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-05.jpg" alt="Duas modelos em vestidos escuros em um estúdio claro" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-06.jpg" alt="Retrato editorial em traje bege" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-07.jpg" alt="Retrato em preto e branco usando blazer" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-08.jpg" alt="Modelo com roupa cinza sobre fundo azul" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-09.jpg" alt="Retrato com iluminação azul e fundo escuro" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-10.jpg" alt="Retrato ambiental em um jardim" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-11.jpg" alt="Retrato editorial em ambiente claro" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-12.jpg" alt="Modelo de óculos escuros em ambiente externo" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-13.jpg" alt="Retrato com iluminação verde e vermelha" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-14.jpg" alt="Moda de rua em uma calçada urbana" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-15.jpg" alt="Retrato de beleza em estúdio" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-16.jpg" alt="Retrato de modelo em fundo verde" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-17.jpg" alt="Retrato usando capuz e óculos amarelos" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-18.jpg" alt="Retrato de modelo em preto e branco" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-19.jpg" alt="Retrato sentado em estúdio" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-20.jpg" alt="Retrato editorial com touca azul em fundo amarelo" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-moda-21.jpg" alt="Modelo caminhando em uma passarela" loading="lazy" decoding="async"></figure>
+    <figure><img src="assets/foto-perfil.jpg" alt="Autorretrato de Vinicius Lima para a capa do portfólio" loading="lazy" decoding="async"></figure>
+    </div>
+   </details>
+  </div>
+  <div class="media-category">
+   <div class="media-category-head"><h3>Bastidores</h3><span>Assistência de set</span></div>
+   <details class="photo-disclosure">
+    <summary>Ver foto de bastidores (1)</summary>
+    <div class="photo-gallery">
+    <figure><img src="assets/foto-bastidores-set.jpg" alt="Equipe em atividade durante uma produção audiovisual" loading="lazy" decoding="async"></figure>
+    </div>
+   </details>
+  </div>
+ </div>
+</section>
+
 <section class="section" id="sobre">
  <div class="wrap">
-  <div class="section-head"><div><div class="section-kicker">02 / Perfil</div><h2>Sobre mim<span style="color:var(--acid)">.</span></h2></div></div>
+  <div class="section-head"><div><div class="section-kicker">03 / Perfil</div><h2>Sobre mim<span style="color:var(--acid)">.</span></h2></div></div>
   <div class="about">
    <div class="about-copy">Sou Vinicius Lima, designer visual interessado em como <em>imagem, cultura e comunicação</em> podem dar forma a ideias claras e memoráveis.</div>
    <div class="about-side">Desenvolvo conceitos visuais e peças gráficas para marcas, projetos culturais e comunicação digital. Meu processo passa por entender o objetivo, definir uma direção visual e adaptar a solução aos formatos necessários, cuidando também da organização dos arquivos para entrega. Minha formação inclui Audiovisual e curso técnico em Informática, combinação que amplia meu repertório em imagem e minha familiaridade com ferramentas e processos digitais.
@@ -228,7 +332,7 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
 
 <section class="section" id="servicos">
  <div class="wrap">
-  <div class="section-head"><div><div class="section-kicker">03 / O que eu faço</div><h2>Serviços<span style="color:var(--acid)">.</span></h2></div></div>
+  <div class="section-head"><div><div class="section-kicker">04 / O que eu faço</div><h2>Serviços<span style="color:var(--acid)">.</span></h2></div></div>
   <div class="services">
    <div class="service"><small>01 — IDENTIDADE</small><h3>Branding & identidade</h3><p>Criação e organização de sistemas visuais: logotipo, cores, tipografia e aplicações para diferentes pontos de contato.</p></div>
    <div class="service"><small>02 — DIGITAL</small><h3>Conteúdo & campanhas</h3><p>Peças para redes sociais, anúncios, stories, banners e e-mail, com adaptações adequadas a cada canal.</p></div>
@@ -239,13 +343,13 @@ body.motion-ready .reveal.is-visible{opacity:1;transform:translateY(0)}
 
 <section class="contact" id="contato">
  <div class="wrap">
-  <div class="section-kicker">04 / Vamos conversar?</div>
+  <div class="section-kicker">05 / Vamos conversar?</div>
   <h2>Tem um projeto<br>em mente<span style="font-family:var(--serif);font-style:italic">?</span></h2>
   <div class="contact-row"><p>Tem uma identidade, campanha ou peça gráfica para tirar do papel? Conte um pouco sobre o contexto e o que você precisa.</p><a href="contato.html">Fale comigo ↗</a></div>
  </div>
 </section>
 </main>
-<footer class="wrap footer"><span>© 2026 Vinicius Lima</span><span>Design portfolio / São Paulo, Brasil</span><a href="#top">Voltar ao topo ↑</a></footer>
+<footer class="wrap footer"><span>© 2026 Vinicius Lima</span><span>Creator portfolio / São Paulo, Brasil</span><a href="#top">Voltar ao topo ↑</a></footer>
 
 <div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title"><div class="modal-card"><button class="close" id="close" aria-label="Fechar">×</button><div class="section-kicker">Estudo visual / Projeto conceitual</div><h3 id="modal-title"></h3><p id="modal-info"></p></div></div>
 <script>
